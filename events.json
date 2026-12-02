@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "source": "https://bayareamotorevents.com/sitemap.xml",
-  "count": 90,
+  "count": 91,
   "events": [
+    {
+      "date": "2026-12-03",
+      "name": "Cool Harbor Nights Car Show & 3rd Annual Toy Dri",
+      "place": "Bay Area",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/cool-harbor-nights-car-show-and-3rd-annual-toy-drive-dec-3-2026"
+    },
     {
       "date": "2026-12-05",
       "name": "Laguna Seca Cars & Coffee Season Finale Toys For",
