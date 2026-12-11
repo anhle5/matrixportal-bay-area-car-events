@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "source": "https://bayareamotorevents.com/sitemap.xml",
-  "count": 87,
+  "count": 88,
   "events": [
+    {
+      "date": "2026-12-12",
+      "name": "Christmas Cars & Cannolis",
+      "place": "Bay Area",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/christmas-cars-and-cannolis-december-12-2026"
+    },
     {
       "date": "2026-12-12",
       "name": "Ggc Bmws & Bagels San Francisco",
