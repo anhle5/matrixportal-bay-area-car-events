@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "source": "https://bayareamotorevents.com/sitemap.xml",
-  "count": 88,
+  "count": 91,
   "events": [
     {
       "date": "2026-12-12",
@@ -618,6 +618,27 @@
       "place": "San Jose",
       "source": "bayareamotorevents",
       "url": "https://bayareamotorevents.com/events/willow-glen-cars-and-coffee-pcnc-1st-sunday-monthly"
+    },
+    {
+      "date": "2027-04-11",
+      "name": "Cars & Coffee Peninsula Redwood City 2nd Sunday ",
+      "place": "Redwood City",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/cars-and-coffee-peninsula-redwood-city-2nd-sunday-of-every-"
+    },
+    {
+      "date": "2027-04-11",
+      "name": "Le Pit Club Moraga Pit Stop",
+      "place": "Bay Area",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/le-pit-club-moraga-pit-stop-every-sunday"
+    },
+    {
+      "date": "2027-04-11",
+      "name": "San Mateo Cars & Coffee Co Hosted By Autovino",
+      "place": "Bay Area",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/san-mateo-cars-and-coffee-co-hosted-by-autovino-2nd-sunday-monthly"
     }
   ]
 }
