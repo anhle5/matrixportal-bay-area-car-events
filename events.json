@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "source": "https://bayareamotorevents.com/sitemap.xml",
-  "count": 75,
+  "count": 76,
   "events": [
     {
       "date": "2026-12-26",
@@ -527,6 +527,13 @@
       "place": "Morgan Hill",
       "source": "bayareamotorevents",
       "url": "https://bayareamotorevents.com/events/morgan-hill-exotic-cars-and-coffee-3rd-sunday-monthly"
+    },
+    {
+      "date": "2027-04-24",
+      "name": "Cars & Coffee Livermore",
+      "place": "Livermore",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/cars-and-coffee-livermore-4th-saturday-monthly"
     }
   ]
 }
