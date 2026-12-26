@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "source": "https://bayareamotorevents.com/sitemap.xml",
-  "count": 76,
+  "count": 87,
   "events": [
     {
       "date": "2026-12-26",
@@ -65,6 +65,13 @@
       "place": "San Jose",
       "source": "bayareamotorevents",
       "url": "https://bayareamotorevents.com/events/willow-glen-cars-and-coffee-pcnc-1st-sunday-monthly"
+    },
+    {
+      "date": "2027-01-10",
+      "name": "Ggc Cars & Coffee San Francisco January 2027",
+      "place": "SF",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/ggc-cars-and-coffee-san-francisco-january-2027-january-10-2027"
     },
     {
       "date": "2027-01-10",
@@ -135,6 +142,13 @@
       "place": "Livermore",
       "source": "bayareamotorevents",
       "url": "https://bayareamotorevents.com/events/cars-and-coffee-livermore-4th-saturday-monthly"
+    },
+    {
+      "date": "2027-01-23",
+      "name": "Ggc Cars & Coffee Bmw Of Napa Valley January 202",
+      "place": "Napa",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/ggc-cars-and-coffee-bmw-of-napa-valley-january-2027-january-23-2027"
     },
     {
       "date": "2027-01-24",
@@ -222,6 +236,13 @@
     },
     {
       "date": "2027-02-20",
+      "name": "Ggc Cars & Coffee San Francisco February 2027",
+      "place": "SF",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/ggc-cars-and-coffee-san-francisco-february-2027-february-20-2027"
+    },
+    {
+      "date": "2027-02-20",
       "name": "Pre Stage At Marin County Civic Center",
       "place": "Marin",
       "source": "bayareamotorevents",
@@ -282,6 +303,13 @@
       "place": "Livermore",
       "source": "bayareamotorevents",
       "url": "https://bayareamotorevents.com/events/cars-and-coffee-livermore-4th-saturday-monthly"
+    },
+    {
+      "date": "2027-02-27",
+      "name": "Ggc Cars & Coffee North Bay February 2027",
+      "place": "Bay Area",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/ggc-cars-and-coffee-north-bay-february-2027-february-27-2027"
     },
     {
       "date": "2027-02-28",
@@ -431,6 +459,13 @@
       "url": "https://bayareamotorevents.com/events/cars-and-coffee-livermore-4th-saturday-monthly"
     },
     {
+      "date": "2027-03-27",
+      "name": "Ggc Cars & Coffee North Bay March 2027",
+      "place": "Bay Area",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/ggc-cars-and-coffee-north-bay-march-2027-march-27-2027"
+    },
+    {
       "date": "2027-03-28",
       "name": "Le Pit Club Moraga Pit Stop",
       "place": "Bay Area",
@@ -443,6 +478,13 @@
       "place": "Bay Area",
       "source": "bayareamotorevents",
       "url": "https://bayareamotorevents.com/events/loma-mar-motor-gathering-last-sunday-monthly-"
+    },
+    {
+      "date": "2027-04-03",
+      "name": "Ggc Cars & Coffee San Francisco April 2027",
+      "place": "SF",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/ggc-cars-and-coffee-san-francisco-april-2027-april-3-2027"
     },
     {
       "date": "2027-04-03",
@@ -487,6 +529,13 @@
       "url": "https://bayareamotorevents.com/events/le-pit-club-moraga-pit-stop-every-sunday"
     },
     {
+      "date": "2027-04-11",
+      "name": "The Cobra Experience Spring Swap Meet 2027",
+      "place": "Bay Area",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/the-cobra-experience-spring-swap-meet-2027-april-11-2027"
+    },
+    {
       "date": "2027-04-17",
       "name": "Cars & Coffee San Jose",
       "place": "San Jose",
@@ -499,6 +548,13 @@
       "place": "Marin",
       "source": "bayareamotorevents",
       "url": "https://bayareamotorevents.com/events/pre-stage-at-marin-county-civic-center-3rd-saturday-monthly"
+    },
+    {
+      "date": "2027-04-18",
+      "name": "42nd Annual Kelley Park Vw Spring Meet 2027",
+      "place": "Bay Area",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/42nd-annual-kelley-park-vw-spring-meet-2027-april-18-2027"
     },
     {
       "date": "2027-04-18",
@@ -534,6 +590,27 @@
       "place": "Livermore",
       "source": "bayareamotorevents",
       "url": "https://bayareamotorevents.com/events/cars-and-coffee-livermore-4th-saturday-monthly"
+    },
+    {
+      "date": "2027-04-25",
+      "name": "Le Pit Club Moraga Pit Stop",
+      "place": "Bay Area",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/le-pit-club-moraga-pit-stop-every-sunday"
+    },
+    {
+      "date": "2027-04-25",
+      "name": "Loma Mar Motor Gathering Last Sunday Monthly",
+      "place": "Bay Area",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/loma-mar-motor-gathering-last-sunday-monthly-"
+    },
+    {
+      "date": "2027-04-25",
+      "name": "Pacific Coast Dream Machines 2027",
+      "place": "Bay Area",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/pacific-coast-dream-machines-2027-april-25-2027"
     }
   ]
 }
