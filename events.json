@@ -1,15 +1,8 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "source": "https://bayareamotorevents.com/sitemap.xml",
-  "count": 85,
+  "count": 86,
   "events": [
-    {
-      "date": "2026-12-31",
-      "name": "PCNC Monthly Meeting",
-      "place": "Bay Area",
-      "source": "bayareamotorevents",
-      "url": "https://bayareamotorevents.com/events/pcnc-monthly-meeting-last-thursday-monthl"
-    },
     {
       "date": "2027-01-02",
       "name": "Mountain View Cars & Coffee",
@@ -79,6 +72,13 @@
       "place": "Sonoma",
       "source": "bayareamotorevents",
       "url": "https://bayareamotorevents.com/events/sonoma-raceway-winter-jam-2027-january-16-17-2027"
+    },
+    {
+      "date": "2027-01-16",
+      "name": "The Ignition Society Presents New Year S Breakfa",
+      "place": "Bay Area",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/the-ignition-society-presents-new-year-s-breakfast-jan-16-2027"
     },
     {
       "date": "2027-01-17",
@@ -597,6 +597,13 @@
       "place": "Bay Area",
       "source": "bayareamotorevents",
       "url": "https://bayareamotorevents.com/events/pcnc-monthly-meeting-last-thursday-monthl"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Mountain View Cars & Coffee",
+      "place": "Mountain View",
+      "source": "bayareamotorevents",
+      "url": "https://bayareamotorevents.com/events/mountain-view-cars-and-coffee-first-saturday-of-ev"
     }
   ]
 }
